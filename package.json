@@ -1,0 +1,44 @@
+{
+  "name": "futuristic-ror-portfolio",
+  "version": "1.0.0",
+  "description": "A futuristic portfolio showcase for a Ruby on Rails developer",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000",
+    "build": "npm run optimize",
+    "optimize": "npx imagemin assets/images/**/* --out-dir=assets/images/optimized",
+    "lint": "eslint assets/js/**/*.js",
+    "format": "prettier --write assets/**/*.{css,js}",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "portfolio",
+    "ruby-on-rails",
+    "web-developer",
+    "futuristic",
+    "responsive",
+    "modern"
+  ],
+  "author": "Ruby on Rails Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "imagemin": "^8.0.0",
+    "imagemin-cli": "^7.0.0",
+    "live-server": "^1.2.2"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/username/futuristic-ror-portfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/futuristic-ror-portfolio/issues"
+  },
+  "homepage": "https://username.github.io/futuristic-ror-portfolio"
+}
