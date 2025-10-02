@@ -1070,8 +1070,8 @@ a:hover {
 
 /* Animation Classes */
 .fade-in {
-  opacity: 0;
-  transform: translateY(30px);
+  opacity: 1;
+  transform: translateY(0);
   transition: all var(--animation-slow) var(--ease-out);
 }
 
@@ -1081,8 +1081,8 @@ a:hover {
 }
 
 .slide-in-left {
-  opacity: 0;
-  transform: translateX(-50px);
+  opacity: 1;
+  transform: translateX(0);
   transition: all var(--animation-slow) var(--ease-out);
 }
 
@@ -1092,8 +1092,8 @@ a:hover {
 }
 
 .slide-in-right {
-  opacity: 0;
-  transform: translateX(50px);
+  opacity: 1;
+  transform: translateX(0);
   transition: all var(--animation-slow) var(--ease-out);
 }
 
